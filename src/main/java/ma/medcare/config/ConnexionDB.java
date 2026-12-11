@@ -10,7 +10,11 @@ public class ConnexionDB {
         "jdbc:mysql://localhost:3306/MedCare?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC&characterEncoding=utf8";
 
     private static final String USER = "root";
+<<<<<<< HEAD
     private static final String PASSWORD = "";
+=======
+    private static final String PASSWORD = "0000";
+>>>>>>> 1a474d09a1ed8d0a1352127e229dd97d0f4a48f9
 
     static {
         try {

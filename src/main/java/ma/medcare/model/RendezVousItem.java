@@ -15,7 +15,11 @@ public class RendezVousItem {
     private String email;
     private LocalDate dateRdv;
     private LocalTime heureRdv;
+<<<<<<< HEAD
     private String statutMySql; 
+=======
+    private String statutMySql; // 'En attente', 'Accepté', 'Refusé', 'Terminé'
+>>>>>>> 1a474d09a1ed8d0a1352127e229dd97d0f4a48f9
     private String motif;
 
     public int getIdRdv() { return idRdv; }
