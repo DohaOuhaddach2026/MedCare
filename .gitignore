@@ -1,6 +1,6 @@
 target/
 bin/
 *.class
-!WAR/MedCare.war
+*.war
 .settings/
 .metadata/
